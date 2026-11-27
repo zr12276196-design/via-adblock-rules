@@ -1,0 +1,289 @@
+! Title: Via 浏览器去广告规则 - 弹窗与悬浮广告
+! Description: 专打弹窗、悬浮/固定广告、底部横幅、App 下载提示与顽固广告位
+! Version: 1.0
+! Updated: 2026-11-27
+! 适用: Via 浏览器(安卓/iOS) - 设置 » 通用 » 广告拦截 » 规则订阅
+! 注意: Via 已内置 EasyList China, 本规则为补充, 不是替代
+! 注意: 末尾的 $popup 通拦可能误伤正经网站的登录/支付弹窗, 如遇此情况请删除那一行
+
+! ========== 一、弹窗与广告联盟域名(网络拦截) ==========
+! Google / 亚马逊广告
+||doubleclick.net^
+||googlesyndication.com^
+||googleads.g.doubleclick.net^
+||pagead2.googlesyndication.com^
+||adservice.google.com^
+||googletagservices.com^
+||amazon-adsystem.com^
+! 百度联盟
+||pos.baidu.com^
+||cpro.baidustatic.com^
+! 腾讯广点通
+||gdt.qq.com^
+! 阿里妈妈
+||tanx.com^
+||atanx.alicdn.com^
+||mmstat.com^
+! 穿山甲(今日头条)
+||pangolin-sdk-toutiao.com^
+||pangolin-sdk-toutiao1.com^
+||pangolin-sdk-toutiao-b.com^
+! 国外广告联盟
+||adnxs.com^
+||adsrvr.org^
+||criteo.com^
+||criteo.net^
+||taboola.com^
+||outbrain.com^
+||mgid.com^
+||revcontent.com^
+||an.yandex.ru^
+||ads.yahoo.com^
+! 弹窗广告联盟(多为境外/成人站弹窗源)
+||popads.net^
+||popcash.net^
+||adcash.com^
+||propellerads.com^
+||exoclick.com^
+||adsterra.com^
+||hilltopads.com^
+||onclickads.net^
+||juicyads.com^
+||plugrush.com^
+||ero-advertising.com^
+||adxpansion.com^
+||clickadu.com^
+||trafficjunky.com^
+||ad-maven.com^
+||popmyads.com^
+! 视频站广告
+||atm.youku.com^
+||afp.iqiyi.com^
+! 常见广告脚本
+*/ads.js$script,third-party
+*/ad.js$script,third-party
+
+! ========== 二、悬浮 / 固定广告(通用隐藏) ==========
+##.float-ad
+##.floating-ad
+##.floating_ads
+##.float_ads
+##.ad-float
+##.ad-floating
+##.ad-fixed
+##.fixed-ad
+##.fixed_ads
+##.sticky-ad
+##.ad-sticky
+##.suspension-ad
+##.suspend-ad
+##.ad-suspension
+##.side-ad
+##.side_ads
+##.right-float
+##.left-float
+##.bottom-ad
+##.bottom_ads
+##.ad-bottom
+##.top-ad
+##.ad-top
+##.ad-banner-fixed
+##.banner-fixed
+##.fixed-banner
+##.float-banner
+##.ad-banner-float
+##.adslot
+##.adSlot
+##.adsbygoogle
+##ins.adsbygoogle
+##[class*="float-ad"]
+##[class*="floating-ad"]
+##[class*="fixed-ad"]
+##[class*="sticky-ad"]
+##[class*="suspension"]
+##[class*="float-banner"]
+##[class*="baidu-ad"]
+##[class*="gdt-ad"]
+##[id*="float-ad"]
+##[id*="floating-ad"]
+##[id*="fixed-ad"]
+##[id*="sticky-ad"]
+##[id*="float-banner"]
+##[id*="google_ads_iframe"]
+##div[id^="google_ads_iframe"]
+##div[style*="position:fixed"][class*="ad"]
+##div[style*="position: fixed"][class*="ad"]
+###float-ad
+###floating-ad
+###fixed-ad
+###sticky-ad
+###ad-float
+###ad-fixed
+###ad-sticky
+###ad-banner
+###ad-bottom
+###ad-top
+###ad-left
+###ad-right
+###ad-side
+###ad-popup
+###ad-modal
+
+! ========== 三、对联 / 漂浮 / 浮窗广告 ==========
+##.duilian
+##.ad-duilian
+##.couplet
+##.couplet-ad
+##.ad-couplet
+##.piaofu
+##.ad-piaofu
+##.fuchuang
+##.ad-fuchuang
+##.fudong
+##.ad-fudong
+##.xuanfu
+##.ad-xuanfu
+##.xuanfu-ad
+##[class*="duilian"]
+##[class*="couplet"]
+##[class*="piaofu"]
+##[class*="fuchuang"]
+##[class*="fudong"]
+##[class*="xuanfu"]
+##[id*="duilian"]
+##[id*="piaofu"]
+##[id*="fuchuang"]
+##[id*="xuanfu"]
+###duilian
+###piaofu
+###fuchuang
+###xuanfu
+
+! ========== 四、底部横幅 / App 下载提示 ==========
+##.app-download
+##.app-download-bar
+##.download-app
+##.download-app-bar
+##.open-app
+##.open-app-bar
+##.app-banner
+##.app-promotion
+##.app-guide
+##.app-tip
+##.app-notice
+##.download-tip
+##.download-bar
+##.bottom-bar-ad
+##.bottom-download
+##.h5-download
+##[class*="download-app"]
+##[class*="open-app"]
+##[class*="app-download"]
+##[class*="app-banner"]
+##[id*="download-app"]
+##[id*="open-app"]
+##[id*="app-download"]
+###app-download
+###download-app
+###open-app
+
+! ========== 五、遮罩 / 弹窗层 ==========
+##.ad-mask
+##.ad-overlay
+##.mask-ad
+##.popup-mask
+##.pop-mask
+##.modal-ad
+##.ad-modal
+##.popup-ad
+##.pop-ad
+##.ad-popup
+##.popup-box-ad
+##.pop-box-ad
+##.ad-pop
+##.pop-layer
+##.popup-layer
+##[class*="popup-ad"]
+##[class*="pop-ad"]
+##[class*="ad-popup"]
+##[class*="ad-mask"]
+##[class*="popup-mask"]
+##[id*="popup-ad"]
+##[id*="pop-ad"]
+##[id*="ad-popup"]
+##[id*="popup-mask"]
+###popup-ad
+###pop-ad
+###ad-popup
+###popup-mask
+###ad-mask
+###ad-modal
+
+! ========== 六、视频悬浮小窗 ==========
+##.mini-player-ad
+##.float-player
+##.video-float
+##.video-floating
+##.player-float
+##.ad-player
+##[class*="float-player"]
+##[class*="video-float"]
+##[class*="mini-player-ad"]
+
+! ========== 七、反广告拦截提示 ==========
+##.adblock-warning
+##.adblock-notice
+##.adblock-tip
+##[class*="adblock"]
+##[id*="adblock"]
+
+! ========== 八、通用广告容器与广告 iframe ==========
+##.ad-container
+##.ad-wrapper
+##.ad-box
+##.ad-wrap
+##.ads-container
+##.ads-box
+##.ad-slot
+##.ad-unit
+##.ad-block
+##.ad-area
+##[class*="ad-container"]
+##[class*="ad-wrapper"]
+##[class*="ad-box"]
+##[class*="ads-container"]
+##[data-ad-slot]
+##[data-ad-client]
+##[id*="ad-container"]
+##[id*="ad-wrapper"]
+##[id*="ad-box"]
+###ad-container
+###ad-wrapper
+###ad-box
+###ads-container
+##iframe[src*="ads"]
+##iframe[src*="doubleclick"]
+##iframe[src*="googlesyndication"]
+##iframe[src*="popads"]
+##iframe[src*="adcash"]
+
+! ========== 九、右下角 / 角落弹窗 ==========
+##.bottom-right-ad
+##.corner-ad
+##.right-bottom-ad
+##[class*="corner-ad"]
+##[class*="bottom-right-ad"]
+##[id*="corner-ad"]
+
+! ========== 十、弹窗窗口通拦(可能误伤登录/支付弹窗) ==========
+! 如正经网站的登录或支付弹窗打不开, 请删除下面这一行
+*$popup,third-party
+||popads.net^$popup
+||popcash.net^$popup
+||adcash.com^$popup
+||adsterra.com^$popup
+||propellerads.com^$popup
+||exoclick.com^$popup
+||hilltopads.com^$popup
+||onclickads.net^$popup
+||clickadu.com^$popup
