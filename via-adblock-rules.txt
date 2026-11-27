@@ -287,3 +287,15 @@
 ||hilltopads.com^$popup
 ||onclickads.net^$popup
 ||clickadu.com^$popup
+
+! ========== 十一、黑料网 heiliao.com 专属规则 ==========
+! 首页文章流里的菠菜横幅(九五娱乐/澳门新葡京等)都是 ssp-placement 广告位, JS 运行时填进去的
+heiliao.com##.ssp-placement
+heiliao.com##[aria-label="广告"]
+heiliao.com##.pgx-slot
+! 弹窗广告组件
+heiliao.com##.component-advertises
+! 底部"添加到主屏幕"条
+heiliao.com##.addbox
+! 统计
+||mc.yandex.ru^
